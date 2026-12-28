@@ -186,18 +186,24 @@
         .stats { grid-template-columns: repeat(2, 1fr); }
         .stats.three { grid-template-columns: repeat(3, 1fr); }
       }
-    </style>
+    
+.ops{margin:14px 0;padding:12px 14px;background:#f6f7f9;border:1px solid var(--border);border-radius:10px;font-size:13.5px;color:var(--text-dim);display:grid;gap:5px}
+.ops b{color:var(--text)} .ops a{color:var(--accent);font-weight:600;text-decoration:none}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 22px}.toolbar input,.toolbar select{font:inherit;padding:11px 14px;border:1px solid var(--border);border-radius:10px;background:#fff}
+.toolbar input{flex:1;min-width:220px}.count{font-size:13.5px;color:var(--text-dim);align-self:center}
+</style>
   </head>
   <body>
     
     <div class="page">
       <header>
         <h1><span class="brand">MainDine</span> — Client Portals</h1>
-        <p>Every client's advertising dashboard in one place. Last 30 days: Nov 28 – Dec 27, 2026.</p>
+        <p>Every client in one place: store, portal, blocker and next step. Ads window Nov 28 – Dec 27, 2026. Updated Dec 28, 2026.</p>
       </header>
 
-      <main class="grid">
-        <article class="card">
+      <div class="toolbar"><input id="q" type="search" placeholder="Search client, owner, city, blocker…" aria-label="Search clients"><select id="stage" aria-label="Filter by stage"><option value="">All stages</option><option>Live</option><option>Setup</option></select><select id="orders" aria-label="Filter by orders"><option value="">All orders</option><option value="has">Has orders</option><option value="zero">Zero / none yet</option></select><span class="count" id="count"></span></div>
+      <main class="grid" id="grid">
+        <article data-stage="Live" data-orders="has" data-search="saruzzo&#x27;s ny pizzeria donghoon lee houston, tx live campaigns off since dec 17 decide relaunch angle and restart ordering push" class="card">
           <h2>Saruzzo's NY Pizzeria</h2>
           <p class="meta">Houston, TX · Catering</p>
           <div class="chart"><div class="chart-label"><span>Daily impressions</span><span class="total">14,195 total</span></div>
@@ -210,10 +216,10 @@
           </div>
           <p style="margin:0 0 4px;font-size:13.5px;color:var(--text-dim);">First real order Oct 26 — $307.73</p>
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">All campaigns off — no delivery Dec 17–27.</p>
-          <a class="view" href="https://clients.maindine.com/saruzzos">View dashboard →</a>
+          <div class="ops"><div><b>Owner</b> Donghoon Lee · <b>City</b> Houston, TX · <b>Stage</b> Live</div><div><b>Orders</b> 1 · <b>Revenue</b> $307.73 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Campaigns off since Dec 17</div><div><b>Next</b> Decide relaunch angle and restart ordering push</div><div class="quick"><a href="https://order.saruzzosnypizzeria.com/order">Order link</a> · <a href="https://clients.maindine.com/saruzzos">Portal</a></div></div><a class="view" href="https://clients.maindine.com/saruzzos">View dashboard →</a>
         </article>
 
-        <article class="card">
+        <article data-stage="Live" data-orders="zero" data-search="gencarelli&#x27;s pizza factory not listed newark, nj live playoff push needs order proof judge playoff catering on verified orders" class="card">
           <h2>Gencarelli's Pizza Factory</h2>
           <p class="meta">Newark, NJ · Pizza &amp; catering</p>
           <div class="chart"><div class="chart-label"><span>Daily impressions</span><span class="total">37,355 total</span></div>
@@ -225,10 +231,10 @@
             <div class="stat"><span class="num">0.28%</span><span class="label">click rate</span></div>
           </div>
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">TOF Awareness and Sales Retargeting both delivering — Dec 27: 3,761 shown (playoff football push).</p>
-          <a class="view" href="https://clients.maindine.com/gencarellis">View dashboard →</a>
+          <div class="ops"><div><b>Owner</b> Not listed · <b>City</b> Newark, NJ · <b>Stage</b> Live</div><div><b>Orders</b> — · <b>Revenue</b> — · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Playoff push needs order proof</div><div><b>Next</b> Judge playoff catering on verified orders</div><div class="quick"><a href="https://catering.gencarellispizzeria.com/order">Order link</a> · <a href="https://clients.maindine.com/gencarellis">Portal</a></div></div><a class="view" href="https://clients.maindine.com/gencarellis">View dashboard →</a>
         </article>
 
-        <article class="card">
+        <article data-stage="Live" data-orders="zero" data-search="kobe sushi not listed santa clara, ca live nye trays running, tracking check owed confirm nye orders and january plan" class="card">
           <h2>Kobe Sushi</h2>
           <p class="meta">Santa Clara, CA · Japanese restaurant</p>
           <div class="chart"><div class="chart-label"><span>Daily impressions</span><span class="total">26,105 total</span></div>
@@ -239,10 +245,10 @@
             <div class="stat"><span class="num">3.40%</span><span class="label">click rate</span></div>
           </div>
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">NYE Party Trays active; holiday tray + gift card campaigns off — Dec 27: 869 shown.</p>
-          <a class="view" href="https://clients.maindine.com/kobe">View dashboard →</a>
+          <div class="ops"><div><b>Owner</b> Not listed · <b>City</b> Santa Clara, CA · <b>Stage</b> Live</div><div><b>Orders</b> — · <b>Revenue</b> — · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> NYE trays running, tracking check owed</div><div><b>Next</b> Confirm NYE orders and January plan</div><div class="quick">Order link: Not listed · <a href="https://clients.maindine.com/kobe">Portal</a></div></div><a class="view" href="https://clients.maindine.com/kobe">View dashboard →</a>
         </article>
 
-        <article class="card">
+        <article data-stage="Live" data-orders="has" data-search="lawless barbecue kevin koch not listed live traffic low, carts not converting reorder push to past buyers" class="card">
           <h2>Lawless Barbecue</h2>
           <p class="meta">Store traffic · No ads running</p>
           <div class="stats">
@@ -252,10 +258,10 @@
             <div class="stat"><span class="num hot">3</span><span class="label">orders</span></div>
           </div>
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">3 orders — first Nov 3 ($441.31), 2 more Dec 15</p>
-          <a class="view" href="https://clients.maindine.com/lawless">View dashboard →</a>
+          <div class="ops"><div><b>Owner</b> Kevin Koch · <b>City</b> Not listed · <b>Stage</b> Live</div><div><b>Orders</b> 3 · <b>Revenue</b> — · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Traffic low, carts not converting</div><div><b>Next</b> Reorder push to past buyers</div><div class="quick"><a href="https://catering.lawlessq.com/order">Order link</a> · <a href="https://clients.maindine.com/lawless">Portal</a></div></div><a class="view" href="https://clients.maindine.com/lawless">View dashboard →</a>
         </article>
 
-        <article class="card">
+        <article data-stage="Live" data-orders="has" data-search="l&amp;g soul food ron gillis not listed live visits not turning into new orders reorder push and catering link check" class="card">
           <h2>L&amp;G Soul Food</h2>
           <p class="meta">Store traffic · No ads running</p>
           <div class="stats">
@@ -265,10 +271,10 @@
             <div class="stat"><span class="num hot">8</span><span class="label">orders</span></div>
           </div>
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">8 orders · $1,280.53 — newest Nov 22: Jay Hairston $95.35, Kevin M Lewis $50.76, Mikkel Christie $89.89</p>
-          <a class="view" href="https://clients.maindine.com/lg">View dashboard →</a>
+          <div class="ops"><div><b>Owner</b> Ron Gillis · <b>City</b> Not listed · <b>Stage</b> Live</div><div><b>Orders</b> 8 · <b>Revenue</b> $1,280.53 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Visits not turning into new orders</div><div><b>Next</b> Reorder push and catering link check</div><div class="quick"><a href="https://catering.l-gsoulfood.com/order">Order link</a> · <a href="https://clients.maindine.com/lg">Portal</a></div></div><a class="view" href="https://clients.maindine.com/lg">View dashboard →</a>
         </article>
 
-        <article class="card">
+        <article data-stage="Live" data-orders="zero" data-search="bronze cafe david mozes las vegas, nv live healthy new year running confirm january campaign and order results" class="card">
           <h2>Bronze Cafe</h2>
           <p class="meta">Las Vegas, NV · Cafe</p>
           <div class="chart"><div class="chart-label"><span>Daily impressions</span><span class="total">45,175 total</span></div>
@@ -282,7 +288,7 @@
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">Healthy New Year 2027 active and delivering — Dec 27: 760 shown. January version scheduled. Winter campaigns off. Board card only; no standalone dashboard.</p>
         </article>
 
-        <article class="card">
+        <article data-stage="Live" data-orders="zero" data-search="golden china wendy liu south pasadena, ca live clicks not converting to orders wendy meeting, confirm own-site orders, nye push" class="card">
           <h2>Golden China</h2>
           <p class="meta">South Pasadena, CA · Chinese restaurant · Catering</p>
           <div class="chart"><div class="chart-label"><span>Daily impressions</span><span class="total">11,066 total</span></div>
@@ -294,17 +300,17 @@
             <div class="stat"><span class="num">234</span><span class="label">landing views</span></div>
           </div>
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">Christmas campaign off. NYE Party Trays active to Dec 31. Party trays moved to top tab Dec 28. $0 toward $1,200 target.</p>
-          <a class="view" href="https://clients.maindine.com/golden-china">View dashboard →</a>
+          <div class="ops"><div><b>Owner</b> David Mozes · <b>City</b> Las Vegas, NV · <b>Stage</b> Live</div><div><b>Orders</b> — · <b>Revenue</b> — · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Healthy New Year running</div><div><b>Next</b> Confirm January campaign and order results</div><div class="quick">Order link: Not listed</div></div><div class="ops"><div><b>Owner</b> Wendy Liu · <b>City</b> South Pasadena, CA · <b>Stage</b> Live</div><div><b>Orders</b> 0 · <b>Revenue</b> $0 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Clicks not converting to orders</div><div><b>Next</b> Wendy meeting, confirm own-site orders, NYE push</div><div class="quick"><a href="https://catering.goldenchinasopas.com/order">Order link</a> · <a href="https://clients.maindine.com/golden-china">Portal</a></div></div><a class="view" href="https://clients.maindine.com/golden-china">View dashboard →</a>
         </article>
 
-        <article class="card muted">
+        <article data-stage="Live" data-orders="zero" data-search="arden&#x27;s angie richards not listed live setup incomplete, socials say call/text finish setup, put ordering link on socials" class="card muted">
           <h2>Arden's</h2>
           <p class="meta">Restaurant · Catering store rebuilt Oct 20, 2026 (46 items)</p>
           <p class="pending-note">Store live since Nov 9 — tracking installed. 7 store visits recorded Nov 30 – Dec 27 and no carts started so far, no orders yet. No ad campaigns running.</p>
-          <span class="pending">Live — 0 orders</span>
+          <div class="ops"><div><b>Owner</b> Angie Richards · <b>City</b> Not listed · <b>Stage</b> Live</div><div><b>Orders</b> 0 · <b>Revenue</b> $0 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Setup incomplete, socials say call/text</div><div><b>Next</b> Finish setup, put ordering link on socials</div><div class="quick"><a href="https://catering.ardensburgerandgrill.com/order">Order link</a></div></div><span class="pending">Live — 0 orders</span>
         </article>
         
-        <article class="card">
+        <article data-stage="Live" data-orders="zero" data-search="mexicocina mezcaleria antonio garcia bronx, ny live campaigns off confirm real orders, decide relaunch" class="card">
           <h2>Mexicocina Mezcaleria</h2>
           <p class="meta">Bronx, NY · Mexican restaurant / mezcal bar · Catering</p>
           <div class="chart"><div class="chart-label"><span>Daily impressions</span><span class="total">8,845 total</span></div>
@@ -315,9 +321,14 @@
             <div class="stat"><span class="num">0.84%</span><span class="label">click rate</span></div>
           </div>
           <p style="margin:0 0 14px;font-size:13.5px;color:var(--text-dim);">Ads delivered Dec 22–23, both campaigns now off: Dec 23 2,867 shown, 2,833 reached, 23 clicks. Dec 27 site: 120 visits, 7 menu views, no carts, checkouts or purchases recorded (120 total).</p>
-          <a class="view" href="https://clients.maindine.com/mexicocina">View dashboard →</a>
+          <div class="ops"><div><b>Owner</b> Antonio Garcia · <b>City</b> Bronx, NY · <b>Stage</b> Live</div><div><b>Orders</b> 0 attributed · <b>Revenue</b> $0 attributed · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Campaigns off</div><div><b>Next</b> Confirm real orders, decide relaunch</div><div class="quick">Order link: Not listed · <a href="https://clients.maindine.com/mexicocina">Portal</a></div></div><a class="view" href="https://clients.maindine.com/mexicocina">View dashboard →</a>
         </article>
-      </main>
+      <article data-stage="Live" data-orders="zero" data-search="smb&#x27;s tiffins sudha seetharaman brooklyn, ny live demand gap, instagram still says dm us update instagram link, push catering buttons" class="card"><h2>SMB&#x27;s Tiffins</h2><p class="meta">Brooklyn, NY · Live</p><p class="pending-note">Store live Nov 13. Catering subdomain and website buttons live Dec 16. Tracking installed Dec 23.</p><div class="ops"><div><b>Owner</b> Sudha Seetharaman · <b>City</b> Brooklyn, NY · <b>Stage</b> Live</div><div><b>Orders</b> 0 · <b>Revenue</b> $0 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Demand gap, Instagram still says DM us</div><div><b>Next</b> Update Instagram link, push catering buttons</div><div class="quick"><a href="https://catering.smbstiffins.com/order">Order link</a> · <a href="https://clients.maindine.com/smb-tiffins">Portal</a></div></div><a class="view" href="https://clients.maindine.com/smb-tiffins">View dashboard →</a></article>
+<article data-stage="Live" data-orders="zero" data-search="cute and cater shareeda ingalls camden, nj live payment setup is the gate, store name display needs fixing complete payment setup, fix store name, add website link" class="card"><h2>Cute and Cater</h2><p class="meta">Camden, NJ · Live</p><p class="pending-note">Storefront live since Nov 9.</p><div class="ops"><div><b>Owner</b> Shareeda Ingalls · <b>City</b> Camden, NJ · <b>Stage</b> Live</div><div><b>Orders</b> 0 · <b>Revenue</b> $0 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Payment setup is the gate, store name display needs fixing</div><div><b>Next</b> Complete payment setup, fix store name, add website link</div><div class="quick"><a href="https://order.cutecater.com/order">Order link</a> · <a href="https://clients.maindine.com/cute-and-cater">Portal</a></div></div><a class="view" href="https://clients.maindine.com/cute-and-cater">View dashboard →</a></article>
+<article data-stage="Live" data-orders="zero" data-search="lakeside pizza akash laiker texas live payment setup pending, website button destination to verify verify catering button click, finish payment setup" class="card"><h2>Lakeside Pizza</h2><p class="meta">Texas · Live</p><p class="pending-note">Catering store verified live Dec 23.</p><div class="ops"><div><b>Owner</b> Akash Laiker · <b>City</b> Texas · <b>Stage</b> Live</div><div><b>Orders</b> 0 · <b>Revenue</b> $0 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Payment setup pending, website button destination to verify</div><div><b>Next</b> Verify catering button click, finish payment setup</div><div class="quick"><a href="https://catering.thelakesidetx.com/home">Order link</a> · <a href="https://clients.maindine.com/lakeside-pizza">Portal</a></div></div><a class="view" href="https://clients.maindine.com/lakeside-pizza">View dashboard →</a></article>
+<article data-stage="Setup" data-orders="zero" data-search="lakeside indian akash laiker texas setup backend built only, domain choice pending (.net wanted) confirm domain, finish setup, launch link" class="card muted"><h2>Lakeside Indian</h2><p class="meta">Texas · Setup</p><p class="pending-note">Built in backend, not launched. Owner wants .net domain, not a catering subdomain.</p><div class="ops"><div><b>Owner</b> Akash Laiker · <b>City</b> Texas · <b>Stage</b> Setup</div><div><b>Orders</b> 0 · <b>Revenue</b> $0 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Backend built only, domain choice pending (.net wanted)</div><div><b>Next</b> Confirm domain, finish setup, launch link</div><div class="quick">Order link: Not launched yet · <a href="https://clients.maindine.com/lakeside-indian">Portal</a></div></div><a class="view" href="https://clients.maindine.com/lakeside-indian">View dashboard →</a></article>
+<article data-stage="Setup" data-orders="zero" data-search="bobo the boba jay modi northridge, ca setup finishing photos, modifiers, logo and payment setup finish setup, owner meeting for payment/domain, put link on website" class="card muted"><h2>Bobo the Boba</h2><p class="meta">Northridge, CA · Setup</p><p class="pending-note">84 items, 14 categories built Dec 28 from submitted catering menu. Pickup and delivery set, noon to 11pm Pacific.</p><div class="ops"><div><b>Owner</b> Jay Modi · <b>City</b> Northridge, CA · <b>Stage</b> Setup</div><div><b>Orders</b> 0 · <b>Revenue</b> $0 · <b>Updated</b> Dec 28, 2026</div><div><b>Blocker</b> Finishing photos, modifiers, logo and payment setup</div><div><b>Next</b> Finish setup, owner meeting for payment/domain, put link on website</div><div class="quick"><a href="https://restogpt.ai/bobo-the-boba/order">Order link</a> · <a href="https://clients.maindine.com/bobo-the-boba">Portal</a></div></div><a class="view" href="https://clients.maindine.com/bobo-the-boba">View dashboard →</a></article>
+</main>
 
       <footer>UPDATED DEC 28, 2026 · MAINDINE</footer>
     </div>
@@ -348,5 +359,9 @@
         });
       })();
     </script>
-  </body>
+  <script>
+(function(){var q=document.getElementById('q'),st=document.getElementById('stage'),od=document.getElementById('orders'),c=document.getElementById('count'),cards=[].slice.call(document.querySelectorAll('#grid .card'));
+function run(){var n=0;cards.forEach(function(card){var ok=(!q.value||card.dataset.search.indexOf(q.value.toLowerCase())>-1)&&(!st.value||card.dataset.stage===st.value)&&(!od.value||card.dataset.orders===od.value);card.style.display=ok?'':'none';if(ok)n++});c.textContent=n+' of '+cards.length+' clients'}
+[q,st,od].forEach(function(el){el.addEventListener('input',run)});run()})();
+</script></body>
 </html>
